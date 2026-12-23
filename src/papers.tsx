@@ -12,7 +12,7 @@ export interface Paper {
   citations: number;
 }
 
-export const lastUpdated = "25 November 2026";
+export const lastUpdated = "23 December 2026";
 
 export const papers: Paper[] = [
   {
@@ -39,7 +39,7 @@ export const papers: Paper[] = [
     volume: "21",
     pages: "1340",
     doi: "10.1038/s41592-024-02321-7",
-    citations: 17,
+    citations: 18,
   },
   {
     title: (
@@ -71,7 +71,7 @@ export const papers: Paper[] = [
     volume: "79",
     pages: "449",
     doi: "10.1107/S2059798323003595",
-    citations: 1151,
+    citations: 1186,
   },
   {
     title: (
@@ -109,7 +109,7 @@ export const papers: Paper[] = [
     volume: "18",
     pages: "156",
     doi: "10.1038/s41592-020-01051-w",
-    citations: 136,
+    citations: 140,
   },
   {
     title: "Shift-field refinement of macromolecular atomic models",
@@ -134,7 +134,7 @@ export const papers: Paper[] = [
     volume: "76",
     pages: "713",
     doi: "10.1107/S2059798320009080",
-    citations: 42,
+    citations: 43,
   },
   {
     title: "Design and Synthesis of 56 Shape-Diverse 3D Fragments",
@@ -145,7 +145,7 @@ export const papers: Paper[] = [
     volume: "26",
     pages: "8969",
     doi: "10.1002/chem.202001123",
-    citations: 71,
+    citations: 72,
   },
   {
     title: "Comparison of automated crystallographic model-building pipelines",
@@ -191,6 +191,6 @@ export const papers: Paper[] = [
     volume: "23",
     pages: "2680",
     doi: "10.1016/j.bmc.2015.04.005",
-    citations: 36,
+    citations: 35,
   },
 ];
